@@ -6,28 +6,22 @@
 
 Faultline is a local-first Go CLI for scheduling bounded HTTP deliveries against literal loopback targets and verifying business state with typed assertions.
 
-## macOS source installation
+## Source installation
 
-Use Go 1.25 or later.
+Use Go 1.25 or later. Sign in to GitHub CLI with access to the private repository.
 
 ```sh
-go install github.com/orivstelq/faultline/cmd/faultline@v0.1.0
+gh repo clone cruxaro/faultline -- --branch v0.1.0
+cd faultline
+go install ./cmd/faultline
 faultline version
 ```
 
 Put `GOBIN` on PATH, or the `bin` directory of the first `GOPATH` entry when `GOBIN` is unset. The Go installation contains the executable. The [repository checkout guide](docs/quickstart.md#repository-checkout) covers building and running the examples from source. macOS standalone archives are excluded pending Developer ID signing and notarization.
 
-## Standalone downloads
+## Historical standalone archives
 
-[Faultline v0.1.0](https://github.com/orivstelq/faultline/releases/tag/v0.1.0) provides standalone archives for these platforms.
-
-| Platform | Download |
-| --- | --- |
-| Linux AMD64 | [tar.gz](https://github.com/orivstelq/faultline/releases/download/v0.1.0/faultline_0.1.0_linux_amd64.tar.gz) |
-| Linux ARM64 | [tar.gz](https://github.com/orivstelq/faultline/releases/download/v0.1.0/faultline_0.1.0_linux_arm64.tar.gz) |
-| Windows AMD64 | [ZIP](https://github.com/orivstelq/faultline/releases/download/v0.1.0/faultline_0.1.0_windows_amd64.zip) |
-
-Follow [release verification](docs/release.md#verify-and-use-a-standalone-archive) before extracting. Archives include the executable, examples, and a [standalone quickstart](docs/standalone-quickstart.md). Windows binaries are unsigned and may be blocked by application controls. Atomic `--report` is unavailable on Windows.
+The original v0.1.0 Linux and Windows downloads are listed in the [release verification record](docs/release.md#verify-and-use-a-standalone-archive). Use the source installation above for a fresh copy.
 
 ## Try duplicate delivery
 

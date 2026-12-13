@@ -1,6 +1,6 @@
 # Release verification
 
-[Faultline v0.1.0](https://github.com/orivstelq/faultline/releases/tag/v0.1.0) provides [Linux and Windows archives](../README.md#standalone-downloads) and [SHA256SUMS](https://github.com/orivstelq/faultline/releases/download/v0.1.0/SHA256SUMS). macOS installs from source.
+The original [Faultline v0.1.0 release](https://github.com/orivstelq/faultline/releases/tag/v0.1.0) listed Linux AMD64, Linux ARM64 and Windows AMD64 archives with [SHA256SUMS](https://github.com/orivstelq/faultline/releases/download/v0.1.0/SHA256SUMS). Use [source installation](../README.md#source-installation) if you do not have the original files.
 
 The application version comes from [VERSION](../internal/buildinfo/VERSION). The JSON schema and planner versions follow their own compatibility rules.
 
@@ -21,7 +21,7 @@ The manual **Release candidate** workflow runs on private main. It retains five 
 
 ## macOS source installation
 
-Follow the [versioned Go installation](../README.md#macos-source-installation). The public workflow excludes macOS AMD64 and ARM64 archives until Developer ID signing and notarization are available.
+Follow the [tagged source installation](../README.md#source-installation). The public workflow excludes macOS AMD64 and ARM64 archives until Developer ID signing and notarization are available.
 
 ## Prepare a public release
 
