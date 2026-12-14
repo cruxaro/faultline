@@ -8,10 +8,10 @@ Faultline is a local-first Go CLI for scheduling bounded HTTP deliveries against
 
 ## Source installation
 
-Use Go 1.25 or later. Sign in to GitHub CLI with access to the private repository.
+Use Go 1.25 or later.
 
 ```sh
-gh repo clone cruxaro/faultline -- --branch v0.1.0
+git clone --branch v0.1.0 https://github.com/cruxaro/faultline.git
 cd faultline
 go install ./cmd/faultline
 faultline version
